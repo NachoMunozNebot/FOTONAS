@@ -1,0 +1,32 @@
+# Archivos de contraseñas y variables de entorno
+.env
+*.env
+*password*
+*secret*
+
+# Claves privadas y certificados
+*.pem
+*.key
+*.crt
+id_rsa
+
+# Copias de seguridad, comprimidos y logs
+*.log
+*.bak
+*.sql
+*.tar.gz
+*.zip
+
+# Fotos pesadas y archivos binarios
+*.raw
+*.cr2
+*.nef
+*.arw
+*.jpg
+*.jpeg
+*.png
+*.psd
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
