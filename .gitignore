@@ -1,21 +1,26 @@
 # Archivos de contraseñas y variables de entorno
 .env
+.env.*
 *.env
 *password*
 *secret*
+credentials.json
 
-# Claves privadas y certificados
+# Configuración local y claves privadas
+config.local.*
 *.pem
 *.key
 *.crt
 id_rsa
 
-# Copias de seguridad, comprimidos y logs
+# Copias de seguridad, bases de datos y logs
 *.log
 *.bak
 *.sql
+*.sqlite3
 *.tar.gz
 *.zip
+backup/
 
 # Fotos pesadas y archivos binarios
 *.raw
